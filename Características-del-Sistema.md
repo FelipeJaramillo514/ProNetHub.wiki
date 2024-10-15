@@ -51,16 +51,8 @@ ProNetHub es una plataforma integral de networking profesional y búsqueda de em
    - Control granular sobre la visibilidad de la información del perfil
    - Protección de datos personales y profesionales
 
-### 4.3 Prioridad y Riesgo
 
-La prioridad de las características se establece de la siguiente manera:
-- Alta: Gestión de perfiles, networking, búsqueda y publicación de empleo
-- Media: Comunicación, contenido y actualizaciones, herramientas para empresas
-- Baja: Características adicionales de desarrollo profesional
-
-El riesgo asociado con el desarrollo e implementación se considera moderado, con especial atención a la seguridad de los datos y la escalabilidad del sistema para manejar un gran número de usuarios y interacciones.
-
-### 4.4 Requisitos Funcionales Generales
+### 4.3 Requisitos Funcionales Generales
 
 REQ-1: El sistema debe soportar un mínimo de 1 millón de usuarios activos.
 
