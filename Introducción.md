@@ -1,4 +1,4 @@
-## 1.1 Propósito
+##  1.1 Propósito
 
 Este documento especifica los requisitos de software para ProNetHub versión 1.0, una plataforma web de ofertas laborales en línea. El alcance de este SRS cubre todas las funcionalidades principales del sistema, incluyendo el registro de usuarios, gestión de perfiles, conexiones entre usuarios, publicación de ofertas de empleo, y características de búsqueda y comunicación.
 
