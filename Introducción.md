@@ -44,18 +44,4 @@ El objetivo de ProNetHub es facilitar la búsqueda de empleo y la contratación 
 3. Mejores Prácticas para Redes Sociales Profesionales, Asociación Internacional de Networking Online, 2024
 4. Documento de Visión y Alcance de ProNetHub v1.1 (documento interno)
 
-# Especificación de Requisitos de Software para ProNetHub
-
-## 2. Descripción General
-
-### 2.1 Perspectiva del Producto
-
-ProNetHub es una nueva plataforma web independiente diseñada para conectar profesionales y empresas en el ámbito laboral. Aunque comparte algunas similitudes con plataformas existentes como LinkedIn, ProNetHub se enfoca en proporcionar una experiencia más personalizada y eficiente para la búsqueda de empleo y la contratación de talento.
-
-El sistema se integra con varios componentes externos:
-
-1. Servicios de autenticación de redes sociales
-2. Servicios de correo electrónico para notificaciones
-3. Servicios de almacenamiento en la nube para archivos multimedia
-4. API de geolocalización para búsquedas basadas en ubicación
 
