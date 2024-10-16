@@ -6,7 +6,7 @@
 | Nombre | Registro con correo electrónico |
 | Descripción | Como Usuario, quiero poder registrarme con mi dirección de correo electrónico, para acceder a la plataforma. |
 | Criterios de Aceptación | - El campo de correo electrónico no debe estar vacío.<br>- El formato del correo electrónico debe ser válido.<br>- La contraseña debe cumplir con los requisitos mínimos de seguridad (mínimo 8 caracteres, al menos un número y una letra mayúscula).<br>- El usuario debe recibir un correo de verificación para activar la cuenta. |
-| Mockups | (https://github.com/FelipeJaramillo514/ProNetHub/blob/main/Wiki_Images/Registro%20de%20usuario.png) |
+| Mockups | ![](https://github.com/FelipeJaramillo514/ProNetHub/blob/main/Wiki_Images/Registro%20de%20usuario.png)
 
 ## HU-015: Comentar en publicaciones
 
