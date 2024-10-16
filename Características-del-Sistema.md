@@ -1,5 +1,3 @@
-[Las secciones anteriores permanecen sin cambios]
-
 ## 4. Características del Sistema
 
 Esta sección proporciona una visión general de las características principales de ProNetHub, abarcando todas las funcionalidades clave del sistema.
