@@ -2,28 +2,11 @@
 
 ### 2.1 Perspectiva del Producto
 
-ProNetHub es una nueva plataforma web independiente diseñada para conectar profesionales y empresas en el ámbito laboral. Aunque comparte algunas similitudes con plataformas existentes como LinkedIn, ProNetHub se enfoca en proporcionar una experiencia más personalizada y eficiente para la búsqueda de empleo y la contratación de talento.
-
-El sistema se integra con varios componentes externos:
-
-1. Servicios de autenticación de redes sociales
-2. Servicios de correo electrónico para notificaciones
-3. Servicios de almacenamiento en la nube para archivos multimedia
-4. API de geolocalización para búsquedas basadas en ubicación
+![](https://github.com/FelipeJaramillo514/ProNetHub/blob/main/Wiki_Images/Diagrama%20de%20clases.jpg)
 
 ### 2.2 Funciones del Producto
 
-Las principales funciones de ProNetHub incluyen:
-
-- Registro y autenticación de usuarios
-- Creación y gestión de perfiles profesionales
-- Networking y gestión de conexiones
-- Publicación y búsqueda de ofertas de empleo
-- Sistema de mensajería interna
-- Compartir y interactuar con contenido profesional
-- Búsqueda avanzada de perfiles y empresas
-- Notificaciones en tiempo real
-- Gestión de privacidad y configuraciones de cuenta
+![](https://github.com/FelipeJaramillo514/ProNetHub/blob/main/Wiki_Images/Diagrama%20de%20contexto.jpeg)
 
 ### 2.3 Clases y Características de los Usuarios
 
