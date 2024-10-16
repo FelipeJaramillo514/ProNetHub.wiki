@@ -1,5 +1,3 @@
-# Historias de Usuario
-
 ## HU-01: Registro con correo electrónico
 
 | Campo | Descripción |
