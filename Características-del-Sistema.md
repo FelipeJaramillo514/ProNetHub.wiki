@@ -10,3 +10,9 @@ ProNetHub es una plataforma integral de networking profesional y búsqueda de em
 
 ### 4.1.1 [HU‐01, Registro de cuenta con Correo Electrónico]
 
+### 4.1.2 [HU‐06, Carga de Foto de Perfil]
+
+### 4.1.3 [HU‐10, Feed de Noticias]
+
+### 4.1.4 [HU‐05, Comentar en Publicaciones]
+
