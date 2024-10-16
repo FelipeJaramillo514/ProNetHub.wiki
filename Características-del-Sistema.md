@@ -8,5 +8,5 @@ Esta sección proporciona una visión general de las características principale
 
 ProNetHub es una plataforma integral de networking profesional y búsqueda de empleo que ofrece a los usuarios una variedad de herramientas para desarrollar su carrera y conectarse con oportunidades laborales. El sistema está diseñado para atender las necesidades tanto de profesionales individuales como de empresas que buscan talento.
 
-### [HU‐01, Registro de cuenta con Correo Electrónico]
+### 4.1.1 [HU‐01, Registro de cuenta con Correo Electrónico]
 
