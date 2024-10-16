@@ -8,9 +8,8 @@ ProNetHub es una plataforma integral de networking profesional y búsqueda de em
 
 ### [4.1.1 HU001, Registro de cuenta](https://github.com/FelipeJaramillo514/ProNetHub/wiki/Historias-de-Usuario#hu-01-registro-con-correo-electrónico)
 
-### 4.1.2 [HU‐06, Carga de Foto de Perfil]
-https://github.com/FelipeJaramillo514/ProNetHub/wiki/Historias-de-Usuario#hu-06-carga-de-foto-de-perfil
-### 4.1.3 [HU‐10, Feed de Noticias]
-https://github.com/FelipeJaramillo514/ProNetHub/wiki/Historias-de-Usuario#hu-010-feed-de-noticias
-### 4.1.4 [HU‐05, Comentar en Publicaciones]
-https://github.com/FelipeJaramillo514/ProNetHub/wiki/Historias-de-Usuario#hu-015-comentar-en-publicaciones
+### [4.1.2 HU‐06, Carga de Foto de Perfil](https://github.com/FelipeJaramillo514/ProNetHub/wiki/Historias-de-Usuario#hu-06-carga-de-foto-de-perfil)
+
+### [4.1.3 HU‐10, Feed de Noticias](https://github.com/FelipeJaramillo514/ProNetHub/wiki/Historias-de-Usuario#hu-010-feed-de-noticias)
+
+### [4.1.4 HU‐05, Comentar en Publicaciones](https://github.com/FelipeJaramillo514/ProNetHub/wiki/Historias-de-Usuario#hu-015-comentar-en-publicaciones)
