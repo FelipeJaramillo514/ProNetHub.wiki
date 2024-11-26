@@ -1,4 +1,4 @@
-## 5.Requisitos no funcionales.
+## 5.1 Requisitos no funcionales.
 
 
 ## Adaptabilidad a diferentes dispositivos (Compatibilidad)
@@ -337,6 +337,136 @@
 | Descripción de la restricción | Usuario que expresa esta restricción | Justificación para esta restricción |
 |-------------------------------|---------------------------------------|--------------------------------------|
 | El sistema debe ofrecer localización basada en la ubicación geográfica de los usuarios. | Dirección de producto | Mejora la experiencia del usuario al adaptar contenido como ofertas laborales y noticias según la región. |
+
+## 5.4 Cuadros de Requisitos No Funcionales.
+
+
+## RQNF001 - Tiempo de Respuesta
+
+| **Fuente**     | Latencia                                                                                 |
+|-----------------|------------------------------------------------------------------------------------------|
+| **Versión**     | 1.0                                                                                     |
+| **Sistema**     | En operación normal. Compatible con situaciones de tráfico elevado.                     |
+| **Respuesta**   | La plataforma debe cargar las páginas en menos de 3 segundos, incluso con más de 1,000 usuarios concurrentes. |
+
+---
+
+## RQNF002 - Seguridad de Datos
+
+| **Fuente**     | Verificación de cumplimiento con normas internacionales.                                  |
+|-----------------|------------------------------------------------------------------------------------------|
+| **Versión**     | 1.0                                                                                     |
+| **Sistema**     | En operación normal. Conforme con estándares de protección de datos internacionales.     |
+| **Respuesta**   | Cumplir con el RGPD y cifrar datos sensibles en reposo y tránsito mediante TLS/SSL.      |
+
+---
+
+## RQNF003 - Disponibilidad
+
+| **Fuente**     | Medición del tiempo de operatividad del sistema.                                          |
+|-----------------|------------------------------------------------------------------------------------------|
+| **Versión**     | 1.0                                                                                     |
+| **Plataforma**  | En operación normal. Garantía de acceso casi constante.                                  |
+| **Respuesta**   | Mantener un tiempo de operatividad del 99.9%.                                            |
+
+---
+
+## RQNF004 - Escalabilidad
+
+| **Fuente**     | Pruebas de rendimiento con diferentes volúmenes de datos.                                 |
+|-----------------|------------------------------------------------------------------------------------------|
+| **Versión**     | 1.0                                                                                     |
+| **Sistema**     | En operación normal. Soporta grandes volúmenes de datos.                                |
+| **Respuesta**   | Diseñado para crecimiento horizontal y vertical sin sacrificar rendimiento.             |
+
+---
+
+## RQNF005 - Recuperación ante Fallos
+
+| **Fuente**     | Simulación de fallos y recuperación.                                                     |
+|-----------------|------------------------------------------------------------------------------------------|
+| **Versión**     | 1.0                                                                                     |
+| **Sistema**     | En operación normal. Garantía de restauración ante desastres.                           |
+| **Respuesta**   | Copias de seguridad automáticas diarias y plan de recuperación en menos de dos horas.   |
+
+---
+
+## RQNF006 - Interoperabilidad
+
+| **Fuente**     | Integración con sistemas externos.                                                       |
+|-----------------|------------------------------------------------------------------------------------------|
+| **Versión**     | 1.0                                                                                     |
+| **Sistema**     | En operación normal. Integración con servicios como CRM y ATS.                          |
+| **Respuesta**   | Uso de APIs estándar como REST o GraphQL.                                               |
+
+---
+
+## RQNF007 - Accesibilidad
+
+| **Fuente**     | Pruebas de accesibilidad con estándares WCAG 2.1.                                        |
+|-----------------|------------------------------------------------------------------------------------------|
+| **Versión**     | 1.0                                                                                     |
+| **Interfaz**    | En operación normal. Cumple con requisitos para personas con discapacidades.            |
+| **Respuesta**   | Compatible con lectores de pantalla, contraste adecuado y navegación por teclado.       |
+
+---
+
+# Escenarios de Calidad
+
+## Tiempo de Respuesta
+
+| **Estímulo**    | Cuando 1,000 usuarios acceden simultáneamente a la plataforma, la página debe cargar en menos de 3 segundos. |
+|------------------|-------------------------------------------------------------------------------------------------------------|
+| **Respuesta**    | El tiempo de carga no debe exceder los 3 segundos en un entorno normal.                                      |
+
+---
+
+## Seguridad de Datos
+
+| **Estímulo**    | Si un usuario introduce información sensible, esta debe ser cifrada inmediatamente tanto en tránsito como en reposo. |
+|------------------|---------------------------------------------------------------------------------------------------------------------|
+| **Respuesta**    | Los datos deben cumplir con los estándares RGPD y utilizar cifrado TLS/SSL siempre.                                 |
+
+---
+
+## Disponibilidad
+
+| **Estímulo**    | En caso de un incremento del tráfico del 50% durante horas pico, el sistema debe permanecer disponible el 99.9% del tiempo. |
+|------------------|----------------------------------------------------------------------------------------------------------------------------|
+| **Respuesta**    | La plataforma debe garantizar disponibilidad casi constante en cualquier situación.                                         |
+
+---
+
+## Escalabilidad
+
+| **Estímulo**    | Si el sistema recibe una carga creciente de usuarios y datos, debe adaptarse horizontal y verticalmente sin reducir el rendimiento. |
+|------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| **Respuesta**    | El sistema debe manejar expansiones sin comprometer la velocidad de respuesta.                                             |
+
+---
+
+## Recuperación ante Fallos
+
+| **Estímulo**    | En caso de una interrupción repentina del servicio, la plataforma debe restaurarse completamente en menos de 2 horas. |
+|------------------|----------------------------------------------------------------------------------------------------------------------|
+| **Respuesta**    | Debe existir un plan de recuperación y respaldo automático diario.                                                  |
+
+---
+
+## Interoperabilidad
+
+| **Estímulo**    | Cuando se conecta un nuevo sistema CRM externo, la integración debe completarse sin conflictos mediante APIs estándar. |
+|------------------|-----------------------------------------------------------------------------------------------------------------------|
+| **Respuesta**    | Las integraciones deben ser rápidas y compatibles con REST o GraphQL.                                               |
+
+---
+
+## Accesibilidad
+
+| **Estímulo**    | Si un usuario con discapacidades utiliza la plataforma, esta debe permitir la navegación con teclado y ser compatible con lectores de pantalla. |
+|------------------|---------------------------------------------------------------------------------------------------------------------------------|
+| **Respuesta**    | Cumplir con los estándares WCAG 2.1 para accesibilidad web.                                                                     |
+
 
 # 5.5 Escenarios de Calidad
 
