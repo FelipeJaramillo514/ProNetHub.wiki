@@ -1,4 +1,4 @@
-## 5.1 Requisitos no funcionales.
+## 5.1 Objetivos de negocio.
 
 
 ## Adaptabilidad a diferentes dispositivos (Compatibilidad)
