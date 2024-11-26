@@ -1,4 +1,109 @@
 ## 5.Requisitos no funcionales.
+
+
+## Objetivo de negocio: Adaptabilidad a diferentes dispositivos (Compatibilidad)
+
+**Descripción del objetivo:**  
+El sistema debe ser completamente funcional y adaptable a diferentes dispositivos (móviles, tabletas y PC).
+
+**Tiempo de cumplimiento:**  
+6 meses, con pruebas periódicas de compatibilidad.
+
+**Mejora esperada en el negocio:**  
+Mejora en la accesibilidad y satisfacción del usuario al permitir el acceso desde diversos dispositivos.
+
+---
+
+## Objetivo de negocio: Capacidad de Respuesta (Performance)
+
+**Descripción del objetivo:**  
+La plataforma debe cargar las páginas y responder a las solicitudes de los usuarios en menos de 3 segundos, incluso con más de 1,000 usuarios concurrentes.
+
+**Tiempo de cumplimiento:**  
+4 meses, con pruebas de rendimiento cada 2 semanas.
+
+**Mejora esperada en el negocio:**  
+Mejorar la experiencia de usuario y garantizar fluidez, incentivando la retención y satisfacción del cliente.
+
+---
+
+## Objetivo de negocio: Escalabilidad
+
+**Descripción del objetivo:**  
+El sistema debe ser capaz de manejar un crecimiento de usuarios y datos mediante una arquitectura escalable horizontal y verticalmente.
+
+**Tiempo de cumplimiento:**  
+6 meses, con auditorías de capacidad mensuales.
+
+**Mejora esperada en el negocio:**  
+Asegurar la estabilidad y soporte de la plataforma ante un aumento de usuarios sin interrupciones.
+
+---
+
+## Objetivo de negocio: Autenticación Segura
+
+**Descripción del objetivo:**  
+Implementar autenticación multifactor y cifrado de contraseñas mediante algoritmos seguros como bcrypt.
+
+**Tiempo de cumplimiento:**  
+3 meses, con validaciones semanales de seguridad.
+
+**Mejora esperada en el negocio:**  
+Reducir riesgos de acceso no autorizado y aumentar la confianza del usuario.
+
+---
+
+## Objetivo de negocio: Protección de Datos
+
+**Descripción del objetivo:**  
+Cumplir con normativas internacionales como el RGPD, implementando cifrado en reposo y en tránsito (TLS/SSL).
+
+**Tiempo de cumplimiento:**  
+4 meses, con revisiones de cumplimiento trimestrales.
+
+**Mejora esperada en el negocio:**  
+Garantizar la confidencialidad de los datos, mejorando la reputación y evitando sanciones legales.
+
+---
+
+## Objetivo de negocio: Tiempo de Operatividad (Uptime)
+
+**Descripción del objetivo:**  
+Garantizar que la plataforma esté disponible el 99.9% del tiempo, utilizando servidores en la nube distribuidos geográficamente.
+
+**Tiempo de cumplimiento:**  
+5 meses, con monitoreo continuo desde el inicio.
+
+**Mejora esperada en el negocio:**  
+Incrementar la confianza de los usuarios al asegurar acceso continuo y confiable.
+
+---
+
+## Objetivo de negocio: Accesibilidad Web
+
+**Descripción del objetivo:**  
+Cumplir con los estándares WCAG 2.1 para usuarios con discapacidades (soporte de lectores de pantalla, navegación por teclado, etc.).
+
+**Tiempo de cumplimiento:**  
+3 meses, con auditorías bimensuales de accesibilidad.
+
+**Mejora esperada en el negocio:**  
+Ampliar el alcance de usuarios y mejorar la percepción inclusiva de la plataforma.
+
+---
+
+## Objetivo de negocio: Compatibilidad Multiplataforma
+
+**Descripción del objetivo:**  
+Garantizar el correcto funcionamiento de la plataforma en navegadores modernos y dispositivos móviles.
+
+**Tiempo de cumplimiento:**  
+4 meses, con pruebas continuas en dispositivos clave.
+
+**Mejora esperada en el negocio:**  
+Aumentar el alcance de la plataforma al ofrecer una experiencia uniforme en todos los dispositivos.
+
+
 ### 5.2 Restricciones de negocio.
 
 
