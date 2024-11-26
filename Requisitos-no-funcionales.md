@@ -539,3 +539,15 @@
 ## Visualización del Árbol
 
 ![Árbol de Utilidad del Sistema][![Captura-de-pantalla-2024-11-25-184619.png](https://i.postimg.cc/qRdrNk28/Captura-de-pantalla-2024-11-25-184619.png)](https://postimg.cc/CZJXtpP1)
+
+# 5.7 Otros
+
+A continuación, se describen requisitos no funcionales que no encajan directamente en atributos de calidad, pero que son esenciales para el correcto funcionamiento y operación del sistema.
+
+- **RNQF019**: La plataforma debe cumplir con todas las normativas legales locales e internacionales aplicables al sector. *(Cumplimiento normativo)*  
+- **RNQF020**: Debe garantizarse que los costos de operación y mantenimiento no excedan el presupuesto establecido durante el primer año. *(Restricción presupuestaria)*  
+- **RNQF021**: Los procesos de implementación del sistema deben ser compatibles con metodologías ágiles para facilitar la iteración y mejora continua. *(Compatibilidad con metodologías)*  
+- **RNQF022**: Todo cambio en la plataforma debe ser documentado detalladamente en un repositorio centralizado accesible a los equipos técnicos. *(Documentación)*  
+- **RNQF023**: El sistema debe garantizar la integridad de los datos en caso de cortes inesperados de energía o fallos en el hardware. *(Integridad de datos)*  
+- **RNQF024**: Los componentes del sistema deben ser compatibles con librerías y frameworks estándar del mercado, para reducir costos de integración. *(Interoperabilidad técnica)*  
+- **RNQF025**: Debe incluirse un entorno de prueba robusto que permita validar nuevas funcionalidades sin afectar el entorno de producción. *(Entorno de pruebas)*  
