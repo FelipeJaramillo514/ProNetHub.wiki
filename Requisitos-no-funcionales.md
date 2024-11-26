@@ -267,7 +267,6 @@
 
 # 5.5 Escenarios de Calidad
 
-Los **escenarios de calidad** describen situaciones específicas para evaluar el comportamiento del sistema en términos de requisitos no funcionales.
 
 ## Escenarios propuestos
 
@@ -305,7 +304,6 @@ Los **escenarios de calidad** describen situaciones específicas para evaluar el
 
 # 5.6 Árbol de Utilidad del Sistema
 
-El **Árbol de Utilidad del Sistema** organiza y jerarquiza los atributos de calidad en función de los objetivos principales.
 
 ## Estructura
 
@@ -338,6 +336,3 @@ El **Árbol de Utilidad del Sistema** organiza y jerarquiza los atributos de cal
 ## Visualización del Árbol
 
 ![Árbol de Utilidad del Sistema](ruta-al-diagrama)
-
-*(Reemplaza `ruta-al-diagrama` con el enlace de la imagen una vez que la subas al repositorio).*
-
