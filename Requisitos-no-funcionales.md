@@ -72,7 +72,7 @@
 | **Mejora esperada en el negocio**  | Aumentar el alcance de la plataforma al ofrecer una experiencia uniforme en todos los dispositivos.      |
 
 
-### 5.2 Restricciones de negocio.
+## 5.2 Restricciones de negocio.
 
 
 | Descripción de la restricción | Usuario que expresa esta restricción | Justificación para esta restricción |
@@ -198,7 +198,7 @@
 |-------------------------------|---------------------------------------|--------------------------------------|
 | La funcionalidad multilingüe debe incluir soporte técnico para caracteres especiales y formatos locales desde el inicio. | Dirección de expansión internacional | Facilitar la adopción global al proporcionar una experiencia localizada y culturalmente relevante. |
 
-### 5.3 Restricciones tecnológicas.
+## 5.3 Restricciones tecnológicas.
 
 
 | Descripción de la restricción | Usuario que expresa esta restricción | Justificación para esta restricción |
