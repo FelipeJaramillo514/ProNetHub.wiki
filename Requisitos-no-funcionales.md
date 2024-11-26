@@ -265,36 +265,79 @@
 |-------------------------------|---------------------------------------|--------------------------------------|
 | El sistema debe ofrecer localización basada en la ubicación geográfica de los usuarios. | Dirección de producto | Mejora la experiencia del usuario al adaptar contenido como ofertas laborales y noticias según la región. |
 
-### 5.2 Escenarios de Calidad.
+# 5.5 Escenarios de Calidad
 
-Tiempo de Respuesta
+Los **escenarios de calidad** describen situaciones específicas para evaluar el comportamiento del sistema en términos de requisitos no funcionales.
 
-Estímulo: Cuando 1,000 usuarios acceden simultáneamente a la plataforma.
-Respuesta esperada: El tiempo de carga de las páginas no debe superar los 3 segundos en condiciones normales.
-Medición: Pruebas de carga y rendimiento periódicas para asegurar la rapidez.
-Seguridad de Datos
+## Escenarios propuestos
 
-Estímulo: Si un usuario introduce información sensible en un formulario o inicia sesión.
-Respuesta esperada: La información debe cifrarse inmediatamente en tránsito (TLS/SSL) y en reposo (AES).
-Medición: Auditorías de cumplimiento de estándares internacionales como RGPD cada trimestre.
-Disponibilidad
+- **Tiempo de Respuesta**
+  - **Estímulo:** Cuando 1,000 usuarios acceden simultáneamente a la plataforma.
+  - **Respuesta esperada:** El tiempo de carga de las páginas no debe superar los 3 segundos en condiciones normales.
+  - **Medición:** Pruebas de carga y rendimiento periódicas para asegurar la rapidez.
 
-Estímulo: Incremento del tráfico del 50% durante horas pico.
-Respuesta esperada: El sistema debe mantener una disponibilidad del 99.9% sin interrupciones.
-Medición: Monitoreo continuo de la plataforma con herramientas como AWS CloudWatch.
-Escalabilidad
+- **Seguridad de Datos**
+  - **Estímulo:** Si un usuario introduce información sensible en un formulario o inicia sesión.
+  - **Respuesta esperada:** La información debe cifrarse inmediatamente en tránsito (TLS/SSL) y en reposo (AES).
+  - **Medición:** Auditorías de cumplimiento de estándares internacionales como RGPD cada trimestre.
 
-Estímulo: Aumento de usuarios activos y volumen de datos en un 30% mensual.
-Respuesta esperada: El sistema debe adaptarse mediante escalabilidad horizontal y vertical sin pérdida de rendimiento.
-Medición: Pruebas mensuales de capacidad y auditorías de infraestructura.
-Recuperación ante Fallos
+- **Disponibilidad**
+  - **Estímulo:** Incremento del tráfico del 50% durante horas pico.
+  - **Respuesta esperada:** El sistema debe mantener una disponibilidad del 99.9% sin interrupciones.
+  - **Medición:** Monitoreo continuo de la plataforma con herramientas como AWS CloudWatch.
 
-Estímulo: Ocurre una interrupción inesperada del servicio (ej.: falla de hardware).
-Respuesta esperada: La plataforma debe restaurarse completamente en menos de 2 horas utilizando respaldos automáticos diarios.
-Medición: Simulación de fallos y tiempos de recuperación cada dos meses.
-Accesibilidad
+- **Escalabilidad**
+  - **Estímulo:** Aumento de usuarios activos y volumen de datos en un 30% mensual.
+  - **Respuesta esperada:** El sistema debe adaptarse mediante escalabilidad horizontal y vertical sin pérdida de rendimiento.
+  - **Medición:** Pruebas mensuales de capacidad y auditorías de infraestructura.
 
-Estímulo: Un usuario con discapacidades visuales utiliza la plataforma.
-Respuesta esperada: El sistema debe permitir navegación por teclado y ser compatible con lectores de pantalla según WCAG 2.1.
-Medición: Auditorías bimensuales con herramientas de accesibilidad como Lighthouse.
+- **Recuperación ante Fallos**
+  - **Estímulo:** Ocurre una interrupción inesperada del servicio (ej.: falla de hardware).
+  - **Respuesta esperada:** La plataforma debe restaurarse completamente en menos de 2 horas utilizando respaldos automáticos diarios.
+  - **Medición:** Simulación de fallos y tiempos de recuperación cada dos meses.
+
+- **Accesibilidad**
+  - **Estímulo:** Un usuario con discapacidades visuales utiliza la plataforma.
+  - **Respuesta esperada:** El sistema debe permitir navegación por teclado y ser compatible con lectores de pantalla según WCAG 2.1.
+  - **Medición:** Auditorías bimensuales con herramientas de accesibilidad como Lighthouse.
+
+---
+
+# 5.6 Árbol de Utilidad del Sistema
+
+El **Árbol de Utilidad del Sistema** organiza y jerarquiza los atributos de calidad en función de los objetivos principales.
+
+## Estructura
+
+- **Raíz (Objetivo General):**  
+  Garantizar una plataforma confiable, accesible y escalable que ofrezca una experiencia de usuario óptima.
+
+- **Rendimiento**
+  - Tiempo de respuesta (< 3 segundos).
+  - Soporte para más de 1,000 usuarios concurrentes.
+
+- **Disponibilidad**
+  - Garantía del 99.9% de tiempo operativo.
+  - Mecanismos de recuperación ante fallos en menos de 2 horas.
+
+- **Escalabilidad**
+  - Crecimiento horizontal (nuevos servidores) y vertical (mejora de hardware).
+  - Adaptación al aumento de usuarios y datos sin comprometer rendimiento.
+
+- **Seguridad**
+  - Cumplimiento del RGPD y normativas internacionales.
+  - Autenticación multifactor y cifrado TLS/SSL.
+
+- **Accesibilidad**
+  - Compatibilidad con estándares WCAG 2.1.
+  - Soporte para usuarios con discapacidades.
+
+- **Interoperabilidad**
+  - Integración con sistemas externos mediante APIs REST/GraphQL.
+
+## Visualización del Árbol
+
+![Árbol de Utilidad del Sistema](ruta-al-diagrama)
+
+*(Reemplaza `ruta-al-diagrama` con el enlace de la imagen una vez que la subas al repositorio).*
 
