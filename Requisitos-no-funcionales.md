@@ -335,4 +335,4 @@
 
 ## Visualización del Árbol
 
-![Árbol de Utilidad del Sistema][Captura-de-pantalla-2024-11-25-184619.png](https://postimg.cc/CZJXtpP1)
+![Árbol de Utilidad del Sistema][![Captura-de-pantalla-2024-11-25-184619.png](https://i.postimg.cc/qRdrNk28/Captura-de-pantalla-2024-11-25-184619.png)](https://postimg.cc/CZJXtpP1)
