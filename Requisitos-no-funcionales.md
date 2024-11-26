@@ -538,7 +538,7 @@
 
 ## Visualización del Árbol
 
-![Árbol de Utilidad del Sistema][![Captura-de-pantalla-2024-11-25-184619.png](https://i.postimg.cc/qRdrNk28/Captura-de-pantalla-2024-11-25-184619.png)](https://postimg.cc/CZJXtpP1)
+[Árbol de Utilidad del Sistema][![Recorrido-del-cliente-1.jpg](https://i.postimg.cc/CMPDMFqh/Recorrido-del-cliente-1.jpg)](https://postimg.cc/WtZtXc8C)
 
 # 5.7 Otros
 
